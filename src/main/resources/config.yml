@@ -1,0 +1,27 @@
+# ─────────────────────────────────────────────
+#  SkyAuction Configuration
+# ─────────────────────────────────────────────
+
+prefix: "&b&lAUCTION &7» "
+
+auction:
+  # Fallback max listings if a player has none of the skyauction.limit.* permissions
+  default-max-listings: 5
+
+  # How many hours a listing stays active before expiring
+  listing-duration-hours: 48
+
+  # How many hours an expired/unclaimed item sits before it is auto-deleted
+  expired-item-removal-hours: 72
+
+  # Tax percentage taken from seller earnings on a successful sale (0 = disabled)
+  tax-percentage: 5.0
+
+  # Min / max price players can list an item for
+  min-price: 1.0
+  max-price: 1000000.0
+
+sounds:
+  enabled: true
+  listing-sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  purchase-sound: ENTITY_PLAYER_LEVELUP

@@ -1,0 +1,38 @@
+name: SkyAuction
+version: '${project.version}'
+main: com.frozen.skyauction.SkyAuction
+api-version: '1.21'
+folia-supported: true
+author: You
+description: Original Vault-based auction house plugin built for Java 25 / Paper 26.1+.
+
+depend: [Vault]
+
+commands:
+  ah:
+    description: Open the auction house
+    usage: /ah [sell <price>|reload|help]
+    aliases: [auctionhouse, auction]
+
+permissions:
+  skyauction.use:
+    description: Open the auction house
+    default: true
+  skyauction.sell:
+    description: List items on the auction house
+    default: true
+  skyauction.limit.5:
+    description: Player can list up to 5 items
+    default: true
+  skyauction.limit.10:
+    description: Player can list up to 10 items
+    default: false
+  skyauction.limit.15:
+    description: Player can list up to 15 items
+    default: false
+  skyauction.limit.unlimited:
+    description: Player can list unlimited items
+    default: false
+  skyauction.admin:
+    description: Admin controls - remove any listing, /ah reload
+    default: op
